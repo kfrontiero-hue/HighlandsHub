@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Highlands Hub Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['"Crimson Text"', 'serif'],
+            },
+            colors: {
+              highlands: {
+                50: '#f4f7f4',
+                100: '#e3ebe3',
+                200: '#c5d6c5',
+                300: '#9bb99b',
+                400: '#729872',
+                500: '#527c52',
+                600: '#3f613f',
+                700: '#334e33',
+                800: '#2a3e2a',
+                900: '#1a261a', // Deep Forest Green
+              },
+              wood: {
+                50: '#fbf7f1',
+                100: '#f5efe6', // Parchment
+                200: '#e6dccb', // Light Wood
+                300: '#d5c4a1',
+                400: '#c2a676',
+                500: '#b0894c', // Oak
+                600: '#96703a',
+                700: '#78562b', // Dark Oak
+                800: '#604526', // Walnut
+                900: '#4d3820', // Deep Wood
+              },
+              stone: {
+                100: '#f5f5f4',
+                200: '#e7e5e4',
+                800: '#292524',
+              }
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-wood-50 text-highlands-900 font-sans antialiased selection:bg-wood-300 selection:text-wood-900">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
